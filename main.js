@@ -1,5 +1,5 @@
 const API_KEY = "cf59e34cacdc2a08f9d1e21828d0e4b8";
-const API_URL = `https://api.themoviedb.org/3/movie/now_playing?api_key=${API_KEY}&language=ko-KR&page=10`;
+const API_URL = `https://api.themoviedb.org/3/movie/now_playing?api_key=${API_KEY}&language=ko-KR&page=1`;
 const IMAGE_BASE = "https://image.tmdb.org/t/p/w500";
 
 const statusEl = document.getElementById("status");
